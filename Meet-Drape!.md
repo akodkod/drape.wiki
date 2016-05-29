@@ -1,6 +1,6 @@
 ## What is Drape?
 
-**Drape** - it's a little bit rewritten and adopted version of Draper for Ruby on Rails 5 only.
+**Drape** - it's a little bit rewritten and adapted version of Draper for Ruby on Rails 5 only.
 
 ## Reasons of creation the Drape
 
