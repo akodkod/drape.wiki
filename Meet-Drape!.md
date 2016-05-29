@@ -15,6 +15,7 @@
 3. Fixed all tests
 4. Fixed most of Rubocop issues
 5. Integrated Travis CI and CodeClimate
+6. [Drape Example Application](https://github.com/MrEmelianenko/drape-example)
 
 ## What need to do?
 
